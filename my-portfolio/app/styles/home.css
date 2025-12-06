@@ -1,0 +1,124 @@
+/* MAIN LAYOUT */
+.home {
+  display: flex;
+  justify-content: center;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  max-width: 700px;
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* PROFILE IMAGE */
+.profile-pic {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid rgba(0, 123, 255, 0.5);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  margin-top:30px ;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* NAME */
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.name-highlight {
+  background: linear-gradient(90deg, #4f46e5, #ec4899, #14b8a6);
+  -webkit-background-clip: text;
+  color: transparent;
+  background-size: 300%;
+  animation: colorShift 4s ease infinite;
+}
+
+@keyframes colorShift {
+  0% { background-position: 0%; }
+  50% { background-position: 100%; }
+  100% { background-position: 0%; }
+}
+
+/* TAGLINE */
+.tagline {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+/* Primary Button */
+.btn {
+  background: #007bff;
+  padding: 12px 22px;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.25s ease;
+  box-shadow: 0 4px 12px rgba(0,123,255,0.3);
+}
+
+.btn:hover {
+  background: #005fcc;
+  transform: translateY(-3px);
+}
+
+/* Outline Button */
+.btn-outline {
+  padding: 12px 22px;
+  color: #007bff;
+  border: 2px solid #007bff;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.btn-outline:hover {
+  background: #007bff;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* ANIMATIONS */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .tagline {
+    font-size: 1.05rem;
+  }
+  .profile-pic {
+    width: 150px;
+    height: 150px;
+  }
+}
